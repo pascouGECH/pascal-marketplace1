@@ -1,0 +1,12 @@
+{
+  "name": "pascal-marketplace",
+  "description": "Pascal's Power Platform and AI agent plugins",
+  "owner": { "name": "Pascal Pembele" },
+  "plugins": [
+    {
+      "name": "power-platform-delivery",
+      "source": "./plugins/power-platform-delivery",
+      "description": "Power Platform architecture and Copilot Studio instruction review"
+    }
+  ]
+}
