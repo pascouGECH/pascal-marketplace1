@@ -1,6 +1,6 @@
 {
   "name": "power-platform-delivery",
   "description": "Skills for designing Power Platform solutions and reviewing Copilot Studio agent instructions.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "Pascal Pembele" }
 }

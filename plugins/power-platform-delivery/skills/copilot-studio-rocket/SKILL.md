@@ -1,6 +1,6 @@
 ---
 name: copilot-studio-rocket
-description: Analyse Microsoft Copilot Studio agent YAML files and score agent instructions using the ROCKET framework (Role, Objectives, Constraints, Knowledge, Execute, Tone). Use when reviewing, auditing, improving, or templating Copilot Studio agent instructions. Triggers on phrases like "score my agent", "review these instructions", "ROCKET framework", "framework details", "framework template", "template for agent instructions", "help with Role", "help with Constraints", or when a .yaml file containing Copilot Studio agent configuration is provided.
+description: Score and improve Microsoft Copilot Studio agent instructions with the ROCKET framework (Role, Objectives, Constraints, Knowledge, Execute, Tone), producing a 1–3 scorecard per dimension with fixes. Use when the user asks to score, review, audit or rewrite agent instructions, shares an agent.mcs.yml or other Copilot Studio YAML, or asks for ROCKET framework details, a ROCKET template, or help with one dimension.
 ---
 
 # Copilot Studio ROCKET Framework Analyser
